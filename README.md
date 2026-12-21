@@ -1,6 +1,6 @@
 # FORM-20821 Problem 11.7 (Question 1): Relative Direct-Injectivity vs. Relative Injectivity
 
-[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science](https://img.shields.io/badge/unsolved--science-FORM--20821-purple)](https://github.com/Okidoki9903/unsolved-science)
+[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science PR #5013](https://img.shields.io/badge/unsolved--science-PR%20%235013-brightgreen.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5013)
 
 This directory contains a standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports) formalization and independent verification suite addressing **Problem 11.7 Question 1** from:
 
