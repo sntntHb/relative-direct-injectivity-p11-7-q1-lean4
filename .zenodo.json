@@ -1,0 +1,28 @@
+{
+  "title": "Relative Direct-Injectivity versus Relative Injectivity and Cohn-Purity Obstructions (Lean 4)",
+  "description": "<p>This work addresses Question 1 of Problem 11.7 (pp. 344–345) of R. J. Pandey and A. K. Pandey, <em>Purity in Module Theory and Its Relatives: A Survey of Foundations, Recent Advances and Open Problems</em>, <em>Scholars Journal of Physics, Mathematics and Statistics</em> 13(10) (2026), 331–349, DOI <code>10.36347/sjpms.2026.v13i10.002</code> (<code>FORM-20821</code>). It asks when every P-direct-injective (P-C2) module is P-injective, especially whether rings where pure-C2 implies pure-injective must be pure-semisimple.</p><p>We prove a general obstruction theorem: any non-split, fully invariant P-submodule of a P-injective module is P-direct-injective and not P-injective (<code>fullyInvariant_pSubmodule_is_pDirectInjective_not_pInjective</code>). For P = All, every proper essential maximal submodule of an indecomposable injective module is C2 and not injective (<code>maximalSubmodule_indecomposableInjective_C2_not_injective</code>), yielding semisimplicity via Kurshan's theorem. For Cohn purity, we prove over any ring R (without Noetherianity) that every finitely presented module is pure-C2 (<code>fp_is_pureDirectInjective</code>) and establish quotient inheritance along surjections. For commutative Noetherian rings, two explicit obstructions—a direct sum of simple Kronecker modules over k[x, y]/(x², xy, y²) (<code>artinian_M_pureC2_not_pureInjective</code>) and the torsion submodule of the π-adic null-sequence module over any complete DVR (<code>dvr_T_pureC2_not_pureInjective</code>)—prove every complete local Noetherian ring where pure-C2 implies pure-injective is an Artinian PIR, hence pure-semisimple.</p><p>Verified in <code>RelativeDirectInjectivity.lean</code> (2,480 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) file with zero custom axioms, paired with <code>verify_all.py</code>. GitHub: https://github.com/sntntHb/relative-direct-injectivity-p11-7-q1-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "module theory",
+    "Cohn purity",
+    "pure-injective modules",
+    "pure-semisimple rings",
+    "relative direct-injectivity",
+    "commutative Noetherian rings"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.36347/sjpms.2026.v13i10.002",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

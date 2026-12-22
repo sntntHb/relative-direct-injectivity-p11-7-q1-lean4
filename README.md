@@ -1,6 +1,6 @@
 # FORM-20821 Problem 11.7 (Question 1): Relative Direct-Injectivity vs. Relative Injectivity
 
-[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science PR #5013](https://img.shields.io/badge/unsolved--science-PR%20%235013-brightgreen.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5013)
+[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science PR #5013](https://img.shields.io/badge/unsolved--science-PR%20%235013-brightgreen.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5013) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25543142.svg)](https://doi.org/10.5281/zenodo.25543142)
 
 This directory contains a standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports) formalization and independent verification suite addressing **Problem 11.7 Question 1** from:
 
@@ -42,3 +42,9 @@ In particular, the survey's motivation highlights the open Cohn-purity question:
 ```bash
 python verify_all.py
 ```
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25543142](https://doi.org/10.5281/zenodo.25543142)
+- **Concept DOI (all versions):** [10.5281/zenodo.25543141](https://doi.org/10.5281/zenodo.25543141)
+- **Zenodo Record:** https://zenodo.org/record/25543142
